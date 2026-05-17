@@ -1,0 +1,20 @@
+# Foundry
+out/
+cache/
+lib/
+broadcast/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+*.env
+
+# Local artifacts
+*.log
+node_modules/
